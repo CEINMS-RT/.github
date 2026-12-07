@@ -1,2 +1,2 @@
 # .github
-Welcome to CEINMS-RT
+General Readme for CEINMS-RT repo
